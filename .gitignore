@@ -7,3 +7,5 @@ data/
 .env
 *.log
 application-secret.properties
+bookstore-image.tar
+bookstore-data-backup/
